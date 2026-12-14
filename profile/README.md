@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="ShipBrew — Small-Batch Open-Source Web Apps" width="100%" />
+<img src="https://raw.githubusercontent.com/shipbrew/.github/main/profile/banner.svg" alt="ShipBrew — Small-Batch Open-Source Web Apps" width="100%" />
 
 <br />
 
