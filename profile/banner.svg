@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ShipBrew — Small-Batch Web Apps, Freshly Brewed and Shipped Fast">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="60%" stop-color="#131922"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="18%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="greenGlow" cx="84%" cy="35%" r="38%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="amberStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#amberGlow)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#greenGlow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="317" rx="19" fill="none" stroke="#30363d" stroke-width="2"/>
+
+  <!-- Subtle dot grid -->
+  <g fill="#30363d" opacity="0.55">
+    <circle cx="960" cy="64" r="2"/><circle cx="992" cy="64" r="2"/><circle cx="1024" cy="64" r="2"/><circle cx="1056" cy="64" r="2"/><circle cx="1088" cy="64" r="2"/><circle cx="1120" cy="64" r="2"/>
+    <circle cx="960" cy="96" r="2"/><circle cx="992" cy="96" r="2"/><circle cx="1024" cy="96" r="2"/><circle cx="1056" cy="96" r="2"/><circle cx="1088" cy="96" r="2"/><circle cx="1120" cy="96" r="2"/>
+    <circle cx="960" cy="128" r="2"/><circle cx="992" cy="128" r="2"/><circle cx="1024" cy="128" r="2"/><circle cx="1056" cy="128" r="2"/><circle cx="1088" cy="128" r="2"/><circle cx="1120" cy="128" r="2"/>
+    <circle cx="960" cy="160" r="2"/><circle cx="992" cy="160" r="2"/><circle cx="1024" cy="160" r="2"/><circle cx="1056" cy="160" r="2"/><circle cx="1088" cy="160" r="2"/><circle cx="1120" cy="160" r="2"/>
+  </g>
+
+  <!-- Emblem Box -->
+  <g transform="translate(84, 78)">
+    <rect width="156" height="156" rx="34" fill="#0d1117" stroke="#30363d" stroke-width="2.5"/>
+    <!-- Steam / Wind waves -->
+    <path d="M62 42 C56 32, 68 24, 62 14" fill="none" stroke="#3fb950" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M84 38 C78 28, 90 20, 84 10" fill="none" stroke="#fbbf24" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- Geometric Sail + Brew Flask -->
+    <path d="M78 44 L118 96 L78 96 Z" fill="url(#amberStroke)" opacity="0.92"/>
+    <path d="M72 56 L42 96 L72 96 Z" fill="#3fb950" opacity="0.9"/>
+    <!-- Ship Hull -->
+    <path d="M32 104 L124 104 L110 128 C108 132, 104 134, 99 134 L57 134 C52 134, 48 132, 46 128 Z" fill="#e6edf3"/>
+    <!-- Subtle Amber Brew Line inside Hull -->
+    <rect x="52" y="113" width="52" height="5" rx="2.5" fill="#f59e0b"/>
+  </g>
+
+  <!-- Brand Typography -->
+  <g transform="translate(276, 104)">
+    <rect x="0" y="0" width="234" height="28" rx="14" fill="#2b210d" stroke="#f59e0b" stroke-opacity="0.5"/>
+    <text x="16" y="19" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="0.8">OPEN-SOURCE TAPROOM</text>
+
+    <text x="0" y="88" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">ShipBrew</text>
+
+    <text x="2" y="130" fill="#9198a1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="400">
+      Small-batch open-source web apps, freshly brewed &amp; shipped fast.
+    </text>
+
+    <!-- Tasting Pills -->
+    <g transform="translate(0, 154)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="136" height="28" rx="8" fill="#12281a" stroke="#3fb950" stroke-opacity="0.45"/>
+      <text x="14" y="19" fill="#3fb950">0% Backend</text>
+
+      <rect x="148" y="0" width="144" height="28" rx="8" fill="#13233a" stroke="#4493f8" stroke-opacity="0.45"/>
+      <text x="162" y="19" fill="#4493f8">0% Paywalls</text>
+
+      <rect x="304" y="0" width="174" height="28" rx="8" fill="#231836" stroke="#a371f7" stroke-opacity="0.45"/>
+      <text x="318" y="19" fill="#a371f7">100% Browser-First</text>
+    </g>
+  </g>
+</svg>
